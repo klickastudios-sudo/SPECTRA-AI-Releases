@@ -4,16 +4,14 @@
 
 A portfolio project by Klicka Studios.
 
-[Try the interactive demo](https://klicka-studio.montessori-m-5975.chatgpt.site/demo.html?project=spectra&lang=en) · [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#spectra)
+[View screenshots and availability](https://klicka-studio.montessori-m-5975.chatgpt.site/demo.html?project=spectra&lang=en) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#spectra)
 
-Explore selected passages from fictional reports. This browser demo uses prepared responses, not a live model. The full local prototype uses Ollama and supports document extraction.
+SPECTRA AI is a local document-analysis prototype with document extraction, source passages and an Ollama-backed AI workflow. The portfolio includes screenshots of the original application.
 
-The browser experience is a separate, simplified interactive showcase with fictional data. It is not the full application.
-
-## Availability
-
-The interactive browser demo is available. A standalone full-version download has not been published.
+**Availability:** a public live AI model and standalone installation package are not currently published. The availability page is an informational preview, not a running AI application. Contact Klicka Studios for further information.
 
 ## Source code and rights
 
-This public repository is a product information and distribution page only. The original implementation and development repository are private. No open-source license is granted. Copyright © 2026 Klicka Studios. All rights reserved.
+This public repository is a product information and distribution page only. The original implementation and development repository are private. No open-source license is granted. Copyright (c) 2026 Klicka Studios. All rights reserved.
+
+Contact: [klickastudios@gmail.com](mailto:klickastudios@gmail.com)
