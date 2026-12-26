@@ -4,11 +4,13 @@
 
 A portfolio project by Klicka Studios.
 
-[View screenshots and availability](https://klicka-studio.montessori-m-5975.chatgpt.site/demo.html?project=spectra&lang=en) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#spectra)
+[Launch browser application](https://spectra-ai-klicka.montessori-m-5975.chatgpt.site/) | [Project overview](https://klicka-studio.montessori-m-5975.chatgpt.site/#spectra)
 
-SPECTRA AI is a local document-analysis prototype with document extraction, source passages and an Ollama-backed AI workflow. The portfolio includes screenshots of the original application.
+The interactive browser edition adapts the original document studio. Import PDF, DOCX, TXT or images with OCR, ask questions about the selected documents, follow source citations, inspect timelines and export results.
 
-**Availability:** a public live AI model and standalone installation package are not currently published. The availability page is an informational preview, not a running AI application. Contact Klicka Studios for further information.
+**Live AI:** The multilingual XLM-RoBERTa extractive question-answering model runs locally in the browser using WebAssembly. Its first use requires consent to download approximately 296 MB. Documents and questions remain on the device; no API key or cloud AI processing is required. Optional generative tools use a separate experimental model (approximately 519 MB). Always verify AI results against the cited passages.
+
+This is a working portfolio beta, not a production deployment for confidential documents. The browser edition is available without an account or paid subscription. A standalone installation package is not currently published.
 
 ## Source code and rights
 
